@@ -1,8 +1,6 @@
 import { createContext, useContext, useEffect, useState } from "react";
 
-
 const AuthContext = createContext(null);
-
 
 export function AuthProvider({ children }) {
   const [token, setToken] = useState(localStorage.getItem("token"));
@@ -44,14 +42,13 @@ export function AuthProvider({ children }) {
         user,
         isAuthenticated: Boolean(token),
         login,
-        logout
+        logout,
       }}
     >
       {children}
     </AuthContext.Provider>
   );
 }
-
 
 export function useAuth() {
   const context = useContext(AuthContext);
