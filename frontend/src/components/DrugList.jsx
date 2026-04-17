@@ -1,6 +1,10 @@
 function DrugList({ drugs }) {
   if (!drugs?.length) {
-    return <p className="text-sm text-slate-500">No drugs identified from the prescription.</p>;
+    return (
+      <p className="text-sm text-slate-500">
+        No drugs identified from the prescription.
+      </p>
+    );
   }
 
   return (

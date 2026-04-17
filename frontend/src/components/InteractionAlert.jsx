@@ -13,7 +13,9 @@ function InteractionAlert({ interactions }) {
   if (!interactions?.length) {
     return (
       <div className="rounded-[1.75rem] border border-white/70 bg-white/90 p-6 shadow-xl shadow-slate-200/60">
-        <h3 className="text-lg font-semibold text-slate-900">Interaction Check</h3>
+        <h3 className="text-lg font-semibold text-slate-900">
+          Interaction Check
+        </h3>
         <p className="mt-2 text-sm text-slate-600">
           No known interactions were found in the current result set.
         </p>
@@ -23,7 +25,9 @@ function InteractionAlert({ interactions }) {
 
   return (
     <div className="rounded-[1.75rem] border border-white/70 bg-white/90 p-6 shadow-xl shadow-slate-200/60">
-      <h3 className="text-lg font-semibold text-slate-900">Interaction Alerts</h3>
+      <h3 className="text-lg font-semibold text-slate-900">
+        Interaction Alerts
+      </h3>
       <div className="mt-4 space-y-3">
         {interactions.map((interaction, index) => (
           <div

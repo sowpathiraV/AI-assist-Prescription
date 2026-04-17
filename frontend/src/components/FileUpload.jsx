@@ -11,7 +11,7 @@ function FileUpload({ onChange, selectedFile, disabled }) {
             />
           ) : (
             <div className="px-6 text-center text-sm text-slate-400">
-              Prescription preview will appear here
+              Prescription preview will appear in here
             </div>
           )}
         </div>

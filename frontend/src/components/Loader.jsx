@@ -1,4 +1,4 @@
-function Loader({ message = "Processing..." }) {
+function Loader({ message = "Processing......" }) {
   return (
     <div className="flex flex-col items-center justify-center gap-3 py-10">
       <div className="h-12 w-12 animate-spin rounded-full border-4 border-cyan-100 border-t-cyan-500" />
@@ -6,5 +6,4 @@ function Loader({ message = "Processing..." }) {
     </div>
   );
 }
-
 export default Loader;
